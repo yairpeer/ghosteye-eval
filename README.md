@@ -23,3 +23,5 @@ python3 eval_harness.py cases.example.jsonl verdicts.example.jsonl
 
 ## License
 MIT — see LICENSE.
+
+Security scanning for this project is supported by [Snyk](https://snyk.io)'s Secure Developer Program.
