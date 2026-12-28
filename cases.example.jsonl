@@ -1,0 +1,3 @@
+{"id": "syn-001", "label": "malicious", "evidence": "Synthetic lookalike domain, newly registered, credential-harvest form pattern."}
+{"id": "syn-002", "label": "benign", "evidence": "Owner-controlled test domain, valid TLS, no forms, documented purpose."}
+{"id": "syn-003", "label": "uncertain", "evidence": "Parked domain, no content, no reputation signals either way."}
